@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Stream Navigator</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body class="font-['JetBrains_Mono'] bg-[#0A0114] ">
+    <!-- Main Header Start -->
+    <header class="w-full p-5 justify-center flex flex-col items-center text-center text-slate-100 font-bold mb-10">
+        <h1 class="text-5xl mb-1.5 font-[poppins] text-shadow-sm text-shadow-white">STARSTREAM NAVIGATOR</h1>
+        <p class="text-lg font-light text-slate-500">Explore the galaxy, one star at a time.</p>
+    </header>
+    <!-- Main Header Start -->
+
+    <!-- Main Start -->
+    <main>
+        <section>
+            <!-- Button Container Start -->
+            <div class="mx-auto w-[90%] max-w-5xl p-10 ring-2 ring-cyan-800 rounded-xl shadow-[10px_10px_35px_-15px_rgba(255,255,255,.50),_-10px_-10px_35px_-15px_rgba(255,255,255,.50)] mb-10">
+                <h1 class="text-[#0FF] text-2xl font-semibold font-[poppins] mb-5.5 text-center">Control Panel</h1>
+                <div class="font-[poppins] grid gap-5 md:grid-cols-3">
+                    <!-- Next Start -->
+                    <button type="button"
+                        id="nextBtn" 
+                        class="flex text-center justify-center items-center gap-1.5 cursor-pointer px-5 py-2.5 rounded-xl text-lg bg-[#0FF] font-medium hover:scale-105 relative overflow-hidden duration-150 transition-all">
+                        <span class="relative z-10 flex items-center gap-1.5">
+                        <i class="fa-regular fa-star"></i> Next Start
+                        </span>
+                        <span class="absolute inset-0 bg-black/5 opacity-0 hover:opacity-100 transition-opacity"></span>
+                    </button>
+
+                    <!-- Discover All -->
+                    <button type="button"
+                        id="discoverBtn" 
+                        class="flex text-center justify-center items-center gap-1.5 cursor-pointer px-5 py-2.5 rounded-xl text-lg bg-[#6633CC] shadow-[1px_1px_35px_-5.5px_rgba(255,255,255)] text-slate-100 font-medium hover:scale-105 relative overflow-hidden duration-150 transition-all">
+                        <span class="relative z-10 flex items-center gap-1.5">
+                        <i class="fa-regular fa-circle-play"></i> Discover All
+                        </span>
+                        <span class="absolute inset-0 bg-black/5 opacity-0 hover:opacity-100 transition-opacity"></span>
+                    </button>
+
+                    <!-- Reset Galaxy -->
+                    <button type="button" 
+                        id="resetBtn"
+                        class="flex text-center justify-center items-center gap-1.5 cursor-pointer px-5 py-2.5 rounded-xl text-lg bg-[#0A0114] font-medium text-purple-500 ring-2 hover:scale-105 relative overflow-hidden duration-150 transition-all hover:text-slate-100">
+                        <span class="relative z-10 flex items-center gap-1.5">
+                        <i class="fa-solid fa-arrow-rotate-left"></i> Reset Galaxy
+                        </span>
+                        <span class="absolute inset-0 bg-white/10 opacity-0 hover:opacity-100 transition-opacity"></span>
+                    </button>
+                </div>
+            </div>
+            <!-- Button Container End -->
+
+            <!-- Card Container Start -->
+            <div class="py-25 px-5 w-[90%] border-slate-200 max-w-5xl grid  mx-auto md:grid-cols-2 xl:grid-cols-3 gap-5" id="cardContainer">
+               <!-- Card -->
+            </div>
+            <!-- Card Container End -->
+        </section>
+    </main>
+    <!-- Main Start -->
+
+    <!-- Footer Start -->
+    <footer class="sticky bottom-0 left-0 z-50 w-[90%] max-w-lg mx-auto bg-[#0A0114] px-10 py-5 rounded-xl ring-2 ring-cyan-800 shadow-[5px_5px_35px_-5px_rgba(255,255,255,0.50)] my-10 flex justify-center items-center">
+        <p class="text-lg text-[#0FF] text-center">Star Discovered : <span id="countTxt" class="text-slate-100"></span> / <span id="totalTxt" class="text-slate-500"></span></p>
+    </footer>
+    <!-- Footer End -->
+    <script src="index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> 
+</body>
+</html>
